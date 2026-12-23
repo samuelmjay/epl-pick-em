@@ -1,6 +1,6 @@
 // Caches only the wrapper shell so the icon opens fast. The league app itself
 // always loads live from Google (scores and picks are never cached).
-const CACHE = 'epl-pickem-shell-v1';
+const CACHE = 'epl-pickem-shell-v2';
 const SHELL = ['./', './index.html', './config.js', './manifest.webmanifest',
   './icon-192.png', './icon-512.png', './apple-touch-icon.png', './favicon-32.png'];
 
